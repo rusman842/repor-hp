@@ -1,0 +1,2358 @@
+{
+  "version": 1,
+  "total": 383,
+  "himnos": {
+    "1": {
+      "numero": 1,
+      "titulo": "Ven, ¡Oh, Todopoderoso!",
+      "audio": "audio/1to50/01. Ven oh todo poderoso.m4a",
+      "partitura": "partiduras/1to50/01_ven_oh_todopoderoso.pdf"
+    },
+    "2": {
+      "numero": 2,
+      "titulo": "Luz de vida celestial",
+      "audio": "audio/1to50/02. Luz de vida celestial.ogg",
+      "partitura": "partiduras/1to50/02_luz_de_vida_celestial.pdf"
+    },
+    "3": {
+      "numero": 3,
+      "titulo": "Alma mía no delires",
+      "audio": "audio/1to50/03. Alma mía no delires.mp3",
+      "partitura": "partiduras/1to50/03_alma_mia_no_delires.pdf"
+    },
+    "4": {
+      "numero": 4,
+      "titulo": "¡Oh! ven, Espíritu de amor",
+      "audio": "audio/1to50/04. Oh ven espiritu de amor.m4a",
+      "partitura": "partiduras/1to50/04_oh_ven_espiritu_de_amor.pdf"
+    },
+    "5": {
+      "numero": 5,
+      "titulo": "De Aquel que obró mi redención",
+      "audio": "audio/1to50/05. De aquel que obró_.m4a",
+      "partitura": "partiduras/1to50/05_de_aquel_que_obro_mi_redencion.pdf"
+    },
+    "6": {
+      "numero": 6,
+      "titulo": "Yo, por Cristo defendido",
+      "audio": "audio/1to50/06. Yo, por cristo defendido_.m4a",
+      "partitura": "partiduras/1to50/06_yo_por_cristo_defendido.pdf"
+    },
+    "7": {
+      "numero": 7,
+      "titulo": "Jesús, ¡cuán infinito",
+      "audio": "audio/1to50/07. Jesús cuan infinito_.m4a",
+      "partitura": "partiduras/1to50/07_jesus_cuan_infinito.pdf"
+    },
+    "8": {
+      "numero": 8,
+      "titulo": "Al santo nombre de Jesús",
+      "audio": "audio/1to50/08. Al santo nombre de Jesús_.m4a",
+      "partitura": "partiduras/1to50/08_al_santo_nombre_de_jesus.pdf"
+    },
+    "9": {
+      "numero": 9,
+      "titulo": "Cantad alegres al Señor",
+      "audio": "audio/1to50/09. Cantad alegre al señor_.m4a",
+      "partitura": "partiduras/1to50/09_cantad_alegres_al_senor.pdf"
+    },
+    "10": {
+      "numero": 10,
+      "titulo": "Todos juntos levantemos",
+      "audio": "audio/1to50/10. Todos juntos levantemos_.m4a",
+      "partitura": "partiduras/1to50/10_todos_juntos_levantemos.pdf"
+    },
+    "11": {
+      "numero": 11,
+      "titulo": "Cantemos aquí con los santos",
+      "audio": "audio/1to50/11. Cantemos aquí con los santos_.m4a",
+      "partitura": "partiduras/1to50/11_cantemos_aqui_con_los_santos.pdf"
+    },
+    "12": {
+      "numero": 12,
+      "titulo": "Cuán firme cimiento se ha dado",
+      "audio": "audio/1to50/12. Cuan firme cimiento se ha dado.m4a",
+      "partitura": "partiduras/1to50/12_cuan_firme_cimiento_se_ha_dado.pdf"
+    },
+    "13": {
+      "numero": 13,
+      "titulo": "A nuestro Padre Dios",
+      "audio": "audio/1to50/13. A nuestro padre Díos_.m4a",
+      "partitura": "partiduras/1to50/13_a_nuestro_padre_dios.pdf"
+    },
+    "14": {
+      "numero": 14,
+      "titulo": "Mortales, por doquier cantad",
+      "audio": "audio/1to50/14. Mortales, por doquier cantad.m4a",
+      "partitura": "partiduras/1to50/14_mortales_por_doquier_cantad.pdf"
+    },
+    "15": {
+      "numero": 15,
+      "titulo": "Venid, con cánticos, venid",
+      "audio": "audio/1to50/15. Venid, con canticos venid_.m4a",
+      "partitura": "partiduras/1to50/15_venid_con_canticos_venid.pdf"
+    },
+    "16": {
+      "numero": 16,
+      "titulo": "¡Despierta! triste pecador",
+      "audio": "audio/1to50/16. Despierta triste pecador_.m4a",
+      "partitura": "partiduras/1to50/16_despierta_triste_pecador.pdf"
+    },
+    "17": {
+      "numero": 17,
+      "titulo": "Creed, pecadores",
+      "audio": "audio/1to50/17. Creed pecadores Jesús salvará_.m4a",
+      "partitura": "partiduras/1to50/17_creed_pecadores.pdf"
+    },
+    "18": {
+      "numero": 18,
+      "titulo": "Venid, pecadores, que Dios",
+      "audio": "audio/1to50/18. Venid pecadores que Dios por su amor.m4a",
+      "partitura": "partiduras/1to50/18_venid_pecadores_que_dios.pdf"
+    },
+    "19": {
+      "numero": 19,
+      "titulo": "Aquel que buscare",
+      "audio": "audio/1to50/19. Aquel que buscare.m4a",
+      "partitura": "partiduras/1to50/19_aquel_que_buscare.pdf"
+    },
+    "20": {
+      "numero": 20,
+      "titulo": "Oídlo, pobre pecador",
+      "audio": "audio/1to50/20. Oídlo, pobre pecador_.m4a",
+      "partitura": "partiduras/1to50/20_oidlo_pobre_pecador.pdf"
+    },
+    "21": {
+      "numero": 21,
+      "titulo": "Venid , pecadores a Cristo venid",
+      "audio": "audio/1to50/21. Venid pecadores_.m4a",
+      "partitura": "partiduras/1to50/21_venid_pecadores_a_cristo_venid.pdf"
+    },
+    "22": {
+      "numero": 22,
+      "titulo": "Ven, alma que lloras",
+      "audio": "audio/1to50/22. Ven, alma que lloras, ven al salvador_.m4a",
+      "partitura": "partiduras/1to50/22_ven_alma_que_lloras.pdf"
+    },
+    "23": {
+      "numero": 23,
+      "titulo": "No os detengáis, seguid a Cristo",
+      "audio": "audio/1to50/23. No os detengais, seguíd a cristo.m4a",
+      "partitura": "partiduras/1to50/23_no_os_detengais_seguid_a_cristo.pdf"
+    },
+    "24": {
+      "numero": 24,
+      "titulo": "Tenebroso mar undoso",
+      "audio": "audio/1to50/24. Tenebroso mar undoso_.m4a",
+      "partitura": "partiduras/1to50/24_tenebroso_mar_undoso.pdf"
+    },
+    "25": {
+      "numero": 25,
+      "titulo": "Roca abierta ya por mí",
+      "audio": "audio/1to50/25. Roca abierta, ya por mi.m4a",
+      "partitura": "partiduras/1to50/25_roca_abierta_ya_por_mi.pdf"
+    },
+    "26": {
+      "numero": 26,
+      "titulo": "¡Oh, Jesús Señor divino!",
+      "audio": "audio/1to50/26. Oh Jesús señor divino_.m4a",
+      "partitura": "partiduras/1to50/26_oh_jesus_senor_divino.pdf"
+    },
+    "27": {
+      "numero": 27,
+      "titulo": "Salvador, a Ti acudo",
+      "audio": "audio/1to50/27. Salvador a tí acudo_.m4a",
+      "partitura": "partiduras/1to50/27_salvador_a_ti_acudo.pdf"
+    },
+    "28": {
+      "numero": 28,
+      "titulo": "Cristo, déjame a mí",
+      "audio": "audio/1to50/28. Cristo, déjame a mí_.m4a",
+      "partitura": "partiduras/1to50/28_cristo_dejame_a_mi.pdf"
+    },
+    "29": {
+      "numero": 29,
+      "titulo": "Cordero santo, Tú",
+      "audio": "audio/1to50/29. Cordero santo, Tú.m4a",
+      "partitura": "partiduras/1to50/29_cordero_santo_tu.pdf"
+    },
+    "30": {
+      "numero": 30,
+      "titulo": "Jesucristo, angustiado, clama a ti",
+      "audio": "audio/1to50/30. Jesúcristo angustiado_.m4a",
+      "partitura": "partiduras/1to50/30_jesucristo_angustiado_clama_a_ti.pdf"
+    },
+    "31": {
+      "numero": 31,
+      "titulo": "Divino guía, dí",
+      "audio": "audio/1to50/31. Divino Guia.m4a",
+      "partitura": "partiduras/1to50/31_divino_guia_di.pdf"
+    },
+    "32": {
+      "numero": 32,
+      "titulo": "Acepta, buen Pastor y Rey",
+      "audio": "audio/1to50/32. Acepta, buen pastor y rey_.m4a",
+      "partitura": "partiduras/1to50/32_acepta_buen_pastor_y_rey.pdf"
+    },
+    "33": {
+      "numero": 33,
+      "titulo": "Bondadoso salvador",
+      "audio": "audio/1to50/33. Bondadoso salvador_.m4a",
+      "partitura": "partiduras/1to50/33_bondadoso_salvador.pdf"
+    },
+    "34": {
+      "numero": 34,
+      "titulo": "Dirígenos, Jesús",
+      "audio": "audio/1to50/34. Dirígenos jesus_.m4a",
+      "partitura": "partiduras/1to50/34_dirigenos_jesus.pdf"
+    },
+    "35": {
+      "numero": 35,
+      "titulo": "Dios de mi vida., heme aquí",
+      "audio": "audio/1to50/35. Dios de mi vida he me aquí_.m4a",
+      "partitura": "partiduras/1to50/35_dios_de_mi_vida_heme_aqui.pdf"
+    },
+    "36": {
+      "numero": 36,
+      "titulo": "¡Oh Jesús! amparo mío",
+      "audio": "audio/1to50/36. Oh Jesús amparo mio.m4a",
+      "partitura": "partiduras/1to50/36_oh_jesus_amparo_mio.pdf"
+    },
+    "37": {
+      "numero": 37,
+      "titulo": "Yo acudo a mi Rey",
+      "audio": "audio/1to50/37. Yo acudo a mi rey_.m4a",
+      "partitura": "partiduras/1to50/37_yo_acudo_a_mi_rey.pdf"
+    },
+    "38": {
+      "numero": 38,
+      "titulo": "Cariñoso Salvador",
+      "audio": "audio/1to50/38. Cariñoso salvador_.m4a",
+      "partitura": "partiduras/1to50/38_carinoso_salvador.pdf"
+    },
+    "39": {
+      "numero": 39,
+      "titulo": "Mirad al Salvador Jesús",
+      "audio": "audio/1to50/39. Mirad al salvador Jesús_.m4a",
+      "partitura": "partiduras/1to50/39_mirad_al_salvador_jesus.pdf"
+    },
+    "40": {
+      "numero": 40,
+      "titulo": "Confío yo en Cristo",
+      "audio": "audio/1to50/40. Confío yo en cristo_.m4a",
+      "partitura": "partiduras/1to50/40_confio_yo_en_cristo.pdf"
+    },
+    "41": {
+      "numero": 41,
+      "titulo": "De heladas cordilleras",
+      "audio": "audio/1to50/41. De heladas cordilleras_.m4a",
+      "partitura": "partiduras/1to50/41_de_heladas_cordilleras.pdf"
+    },
+    "42": {
+      "numero": 42,
+      "titulo": "Yo, vil, indigno pecador",
+      "audio": "audio/1to50/42. Yo, vil, indigno pecador_.m4a",
+      "partitura": "partiduras/1to50/42_yo_vil_indigno_pecador.pdf"
+    },
+    "43": {
+      "numero": 43,
+      "titulo": "Hay una fuente carmesí",
+      "audio": "audio/1to50/43. Hay una fuente carmesí_.m4a",
+      "partitura": "partiduras/1to50/43_hay_una_fuente_carmesi.pdf"
+    },
+    "44": {
+      "numero": 44,
+      "titulo": "Yo confío en Jesús",
+      "audio": "audio/1to50/44. Yo confío en jesus_.m4a",
+      "partitura": "partiduras/1to50/44_yo_confio_en_jesus.pdf"
+    },
+    "45": {
+      "numero": 45,
+      "titulo": "De su trono, mi Jesús",
+      "audio": "audio/1to50/45. De su trono, mi jesus_.m4a",
+      "partitura": "partiduras/1to50/45_de_su_trono_mi_jesus.pdf"
+    },
+    "46": {
+      "numero": 46,
+      "titulo": "Soy triste pecador",
+      "audio": "audio/1to50/46. Soy triste pecador.m4a",
+      "partitura": "partiduras/1to50/46_soy_triste_pecador.pdf"
+    },
+    "47": {
+      "numero": 47,
+      "titulo": "Tal como soy",
+      "audio": "audio/1to50/47. Tal como soy_.m4a",
+      "partitura": "partiduras/1to50/47_tal_como_soy.pdf"
+    },
+    "48": {
+      "numero": 48,
+      "titulo": "No hay otro mediador",
+      "audio": "audio/1to50/48. No hay otro mediador.m4a",
+      "partitura": "partiduras/1to50/48_no_hay_otro_mediador.pdf"
+    },
+    "49": {
+      "numero": 49,
+      "titulo": "Si yo mis pecados pudiera lavar",
+      "audio": "audio/1to50/49. Si yo mis pecados pudiera lavar_.m4a",
+      "partitura": "partiduras/1to50/49_si_yo_mis_pecados_pudiera_lavar.pdf"
+    },
+    "50": {
+      "numero": 50,
+      "titulo": "Gozo hay en el cielo",
+      "audio": "audio/1to50/50. Gozo hay en el cielo_.m4a",
+      "partitura": "partiduras/1to50/50_gozo_hay_en_el_cielo.pdf"
+    },
+    "51": {
+      "numero": 51,
+      "titulo": "Suenen dulces himnos",
+      "audio": "audio/51to100/51. Suenen dulces himnos_.m4a",
+      "partitura": "partiduras/51to100/51_suenen_dulces_himnos.pdf"
+    },
+    "52": {
+      "numero": 52,
+      "titulo": "¿Cómo puede el pecador?",
+      "audio": "audio/51to100/52. Como puede el pecador_.m4a",
+      "partitura": "partiduras/51to100/52_como_puede_el_pecador.pdf"
+    },
+    "53": {
+      "numero": 53,
+      "titulo": "Cuán bendito es el hombre",
+      "audio": "audio/51to100/53. Cuan bendito es el hombre_.m4a",
+      "partitura": "partiduras/51to100/53_cuan_bendito_es_el_hombre.pdf"
+    },
+    "54": {
+      "numero": 54,
+      "titulo": "Un ancla tenemos",
+      "audio": "audio/51to100/54. Un ancla tenemos.m4a",
+      "partitura": "partiduras/51to100/54_un_ancla_tenemos.pdf"
+    },
+    "55": {
+      "numero": 55,
+      "titulo": "¡Cuán dulce!, ¡Oh divino amor!",
+      "audio": "audio/51to100/55. Cuan dulce oh divino amor_.m4a",
+      "partitura": "partiduras/51to100/55_cuan_dulce_oh_divino_amor.pdf"
+    },
+    "56": {
+      "numero": 56,
+      "titulo": "Dios Jehová es mi Pastor",
+      "audio": "audio/51to100/56. Dios jehova es mi pastor_.m4a",
+      "partitura": "partiduras/51to100/56_dios_jehova_es_mi_pastor.pdf"
+    },
+    "57": {
+      "numero": 57,
+      "titulo": "Concédeme, Jesús, poder",
+      "audio": "audio/51to100/57. Concedeme, Jesús poder.m4a",
+      "partitura": "partiduras/51to100/57_concedeme_jesus_poder.pdf"
+    },
+    "58": {
+      "numero": 58,
+      "titulo": "Creyente, nada",
+      "audio": "audio/51to100/58. Creyente, nada contra el mar fuerte.m4a",
+      "partitura": "partiduras/51to100/58_creyente_nada.pdf"
+    },
+    "59": {
+      "numero": 59,
+      "titulo": "Siempre hablamos del mundo dichoso",
+      "audio": "audio/51to100/59. Siempre hablamos del mundo dichoso_.m4a",
+      "partitura": "partiduras/51to100/59_siempre_hablamos_del_mundo_dichoso.pdf"
+    },
+    "60": {
+      "numero": 60,
+      "titulo": "Dios del Cielo, clemente, benigno",
+      "audio": "audio/51to100/60. Dios del cielo Clemente_.m4a",
+      "partitura": "partiduras/51to100/60_dios_del_cielo_clemente_benigno.pdf"
+    },
+    "61": {
+      "numero": 61,
+      "titulo": "Voy al cielo, soy peregrino",
+      "audio": "audio/51to100/61. Voy al cielo soy peregrino_.m4a",
+      "partitura": "partiduras/51to100/61_voy_al_cielo_soy_peregrino.pdf"
+    },
+    "62": {
+      "numero": 62,
+      "titulo": "Jerusalén hogar feliz",
+      "audio": "audio/51to100/62. Jerusalén hogar feliz_.m4a",
+      "partitura": "partiduras/51to100/62_jerusalen_hogar_feliz.pdf"
+    },
+    "63": {
+      "numero": 63,
+      "titulo": "Hay un mundo feliz más allá",
+      "audio": "audio/51to100/63. Hay un mundo feliz más allá_.m4a",
+      "partitura": "partiduras/51to100/63_hay_un_mundo_feliz_mas_alla.pdf"
+    },
+    "64": {
+      "numero": 64,
+      "titulo": "Pecador ven al dulce Jesús",
+      "audio": "audio/51to100/64. Pecador ven al dulce Jesús.m4a",
+      "partitura": "partiduras/51to100/64_pecador_ven_al_dulce_jesus.pdf"
+    },
+    "65": {
+      "numero": 65,
+      "titulo": "Cantaré, cantaré, del hermoso país",
+      "audio": "audio/51to100/65. Cantaré cantaré del hermoso país_.m4a",
+      "partitura": "partiduras/51to100/65_cantare_cantare_del_hermoso_pais.pdf"
+    },
+    "66": {
+      "numero": 66,
+      "titulo": "El Salvador está aquí",
+      "audio": "audio/51to100/66. El salvador está aquí_.m4a",
+      "partitura": "partiduras/51to100/66_el_salvador_esta_aqui.pdf"
+    },
+    "67": {
+      "numero": 67,
+      "titulo": "La tierna voz del Salvador",
+      "audio": "audio/51to100/67. La tierna voz del salvador_.m4a",
+      "partitura": "partiduras/51to100/67_la_tierna_voz_del_salvador.pdf"
+    },
+    "68": {
+      "numero": 68,
+      "titulo": "¡Oh! cuán grande el amor",
+      "audio": "audio/51to100/68. Oh cuan grande el amor_.m4a",
+      "partitura": "partiduras/51to100/68_oh_cuan_grande_el_amor.pdf"
+    },
+    "69": {
+      "numero": 69,
+      "titulo": "Ved del cielo descendiendo",
+      "audio": "audio/51to100/69. Ved del cielo descendiendo_.m4a",
+      "partitura": "partiduras/51to100/69_ved_del_cielo_descendiendo.pdf"
+    },
+    "70": {
+      "numero": 70,
+      "titulo": "La Palabra hoy sembrada",
+      "audio": "audio/51to100/70. La palabra de hoy es sembrada_.m4a",
+      "partitura": "partiduras/51to100/70_la_palabra_hoy_sembrada.pdf"
+    },
+    "71": {
+      "numero": 71,
+      "titulo": "Rostro divino",
+      "audio": "audio/51to100/71. Rostro divino_.m4a",
+      "partitura": "partiduras/51to100/71_rostro_divino.pdf"
+    },
+    "72": {
+      "numero": 72,
+      "titulo": "¡Oh, Padre eterno!",
+      "audio": "audio/51to100/72. Oh padre eterno.m4a",
+      "partitura": "partiduras/51to100/72_oh_padre_eterno.pdf"
+    },
+    "73": {
+      "numero": 73,
+      "titulo": "De júbilo llena",
+      "audio": "audio/51to100/73. De Júbilos llena al Díos de la vida_.m4a",
+      "partitura": "partiduras/51to100/73_de_jubilo_llena.pdf"
+    },
+    "74": {
+      "numero": 74,
+      "titulo": "Meditad en que hay un lugar",
+      "audio": "audio/51to100/74. Meditad en que hay un lugar.m4a",
+      "partitura": "partiduras/51to100/74_meditad_en_que_hay_un_lugar.pdf"
+    },
+    "75": {
+      "numero": 75,
+      "titulo": "Alma, cese tu dolor",
+      "audio": "audio/51to100/75. Alma cese tu dolor_.m4a",
+      "partitura": "partiduras/51to100/75_alma_cese_tu_dolor.pdf"
+    },
+    "76": {
+      "numero": 76,
+      "titulo": "Heme aquí Jesús bendito",
+      "audio": "audio/51to100/76. Heme aquí Jesús Bendito_.m4a",
+      "partitura": "partiduras/51to100/76_heme_aqui_jesus_bendito.pdf"
+    },
+    "77": {
+      "numero": 77,
+      "titulo": "Un buen amigo hallé",
+      "audio": "audio/51to100/77. Un buen amigo Hallé_.m4a",
+      "partitura": "partiduras/51to100/77_un_buen_amigo_halle.pdf"
+    },
+    "78": {
+      "numero": 78,
+      "titulo": "En el curso de este día",
+      "audio": "audio/51to100/78. En el curso de este día_.m4a",
+      "partitura": "partiduras/51to100/78_en_el_curso_de_este_dia.pdf"
+    },
+    "79": {
+      "numero": 79,
+      "titulo": "En la ciudad de Dios",
+      "audio": "audio/51to100/79. En la ciudad de Dios_.m4a",
+      "partitura": "partiduras/51to100/79_en_la_ciudad_de_dios.pdf"
+    },
+    "80": {
+      "numero": 80,
+      "titulo": "Ven a Cristo, ven ahora",
+      "audio": "audio/51to100/80. Ven a cristo, ven ahora_.m4a",
+      "partitura": "partiduras/51to100/80_ven_a_cristo_ven_ahora.pdf"
+    },
+    "81": {
+      "numero": 81,
+      "titulo": "Ni en la tierra, ni en el cielo",
+      "audio": "audio/51to100/81. Ni en la tierra, y en el cielo_.m4a",
+      "partitura": "partiduras/51to100/81_ni_en_la_tierra_ni_en_el_cielo.pdf"
+    },
+    "82": {
+      "numero": 82,
+      "titulo": "La vida es ficticia",
+      "audio": "audio/51to100/82. La vida es ficticia_.m4a",
+      "partitura": "partiduras/51to100/82_la_vida_es_ficticia.pdf"
+    },
+    "83": {
+      "numero": 83,
+      "titulo": "Desechemos pueriles temores",
+      "audio": "audio/51to100/83. Desechemos peuriles temores_.m4a",
+      "partitura": "partiduras/51to100/83_desechemos_pueriles_temores.pdf"
+    },
+    "84": {
+      "numero": 84,
+      "titulo": "La diestra del Excelso",
+      "audio": "audio/51to100/84. La diestra del excelso_.m4a",
+      "partitura": "partiduras/51to100/84_la_diestra_del_excelso.pdf"
+    },
+    "85": {
+      "numero": 85,
+      "titulo": "Jesús, mi Salvador, ¿será posible?",
+      "audio": "audio/51to100/85. Jesús mi salvador_.m4a",
+      "partitura": "partiduras/51to100/85_jesus_mi_salvador_sera_posible.pdf"
+    },
+    "86": {
+      "numero": 86,
+      "titulo": "Sol de mi ser, mi Salvador",
+      "audio": "audio/51to100/86. Sol de mi ser_.m4a",
+      "partitura": "partiduras/51to100/86_sol_de_mi_ser_mi_salvador.pdf"
+    },
+    "87": {
+      "numero": 87,
+      "titulo": "Venid, venid zagales",
+      "audio": "audio/51to100/87. Venid, venid zagales_.m4a",
+      "partitura": "partiduras/51to100/87_venid_venid_zagales.pdf"
+    },
+    "88": {
+      "numero": 88,
+      "titulo": "Obediente a tu mandato",
+      "audio": "audio/51to100/88. Obedientes a tu mandato_.m4a",
+      "partitura": "partiduras/51to100/88_obediente_a_tu_mandato.pdf"
+    },
+    "89": {
+      "numero": 89,
+      "titulo": "Cuán dulce el nombre de Jesús",
+      "audio": "audio/51to100/89. Cuan dulce el nombre de jesús_.m4a",
+      "partitura": "partiduras/51to100/89_cuan_dulce_el_nombre_de_jesus.pdf"
+    },
+    "90": {
+      "numero": 90,
+      "titulo": "Aún hay lugar",
+      "audio": "audio/51to100/90. Aun hay lugar_.m4a",
+      "partitura": "partiduras/51to100/90_aun_hay_lugar.pdf"
+    },
+    "91": {
+      "numero": 91,
+      "titulo": "Más cerca, ¡oh, Dios! de Ti",
+      "audio": "audio/51to100/91. Más cerca oh Díos de ti_.m4a",
+      "partitura": "partiduras/51to100/91_mas_cerca_oh_dios_de_ti.pdf"
+    },
+    "92": {
+      "numero": 92,
+      "titulo": "Jesucristo ha venido",
+      "audio": "audio/51to100/92. Jesucristo ha venido_.m4a",
+      "partitura": "partiduras/51to100/92_jesucristo_ha_venido.pdf"
+    },
+    "93": {
+      "numero": 93,
+      "titulo": "Es Cristo mi pastor fiel",
+      "audio": "audio/51to100/93. Es cristo mi pastor fiel_.m4a",
+      "partitura": "partiduras/51to100/93_es_cristo_mi_pastor_fiel.pdf"
+    },
+    "94": {
+      "numero": 94,
+      "titulo": "Cristo bendito",
+      "audio": "audio/51to100/94. Cristo bendito_.m4a",
+      "partitura": "partiduras/51to100/94_cristo_bendito.pdf"
+    },
+    "95": {
+      "numero": 95,
+      "titulo": "De pie, de pie, soldados",
+      "audio": "audio/51to100/95. De pie, de pie soldado.m4a",
+      "partitura": "partiduras/51to100/95_de_pie_de_pie_soldados.pdf"
+    },
+    "96": {
+      "numero": 96,
+      "titulo": "La nave evangelista",
+      "audio": "audio/51to100/96. La nave evangelista_.m4a",
+      "partitura": "partiduras/51to100/96_la_nave_evangelista.pdf"
+    },
+    "97": {
+      "numero": 97,
+      "titulo": "Nos veremos en el río",
+      "audio": "audio/51to100/97. Nos veremos en el río_.m4a",
+      "partitura": "partiduras/51to100/97_nos_veremos_en_el_rio.pdf"
+    },
+    "98": {
+      "numero": 98,
+      "titulo": "¡Santo!, ¡Santo!, ¡Santo!",
+      "audio": "audio/51to100/98. Santo santo santo_.m4a",
+      "partitura": "partiduras/51to100/98_santo_santo_santo.pdf"
+    },
+    "99": {
+      "numero": 99,
+      "titulo": "Hoy es día de reposo",
+      "audio": "audio/51to100/99. Hoy es día de reposo_.m4a",
+      "partitura": "partiduras/51to100/99_hoy_es_dia_de_reposo.pdf"
+    },
+    "100": {
+      "numero": 100,
+      "titulo": "¡Oh, qué amigo nos es Cristo!",
+      "audio": "audio/51to100/100. Oh que amigo nos es cristo_.m4a",
+      "partitura": "partiduras/51to100/100_oh_que_amigo_nos_es_cristo.pdf"
+    },
+    "101": {
+      "numero": 101,
+      "titulo": "Señor Jesús, la luz del día se fue",
+      "audio": "audio/101to150/101. Señor Jesús la luz del día se fue_.m4a",
+      "partitura": "partiduras/101to150/101_senor_jesus_la_luz_del_dia_se_fue.pdf"
+    },
+    "102": {
+      "numero": 102,
+      "titulo": "Santa Biblia, para mí",
+      "audio": "audio/101to150/102. Santa biblia para mi_.m4a",
+      "partitura": "partiduras/101to150/102_santa_biblia_para_mi.pdf"
+    },
+    "103": {
+      "numero": 103,
+      "titulo": "Cuando leo en la Biblia",
+      "audio": "audio/101to150/103. Cuándo leo en la Biblia_.m4a",
+      "partitura": "partiduras/101to150/103_cuando_leo_en_la_biblia.pdf"
+    },
+    "104": {
+      "numero": 104,
+      "titulo": "Dime la antigua historia",
+      "audio": "audio/101to150/104. Díme la antigua historia_.m4a",
+      "partitura": "partiduras/101to150/104_dime_la_antigua_historia.pdf"
+    },
+    "105": {
+      "numero": 105,
+      "titulo": "¡Oh!, cantádmelas otra vez",
+      "audio": "audio/101to150/105. Oh cantadmelas otra vez_.m4a",
+      "partitura": "partiduras/101to150/105_oh_cantadmelas_otra_vez.pdf"
+    },
+    "106": {
+      "numero": 106,
+      "titulo": "Oíd un son en alta esfera",
+      "audio": "audio/101to150/106. Oid un son en alta esfera_.m4a",
+      "partitura": "partiduras/101to150/106_oid_un_son_en_alta_esfera.pdf"
+    },
+    "107": {
+      "numero": 107,
+      "titulo": "¡Noche de paz!",
+      "audio": "audio/101to150/107. Noche de paz_.m4a",
+      "partitura": "partiduras/101to150/107_noche_de_paz.pdf"
+    },
+    "108": {
+      "numero": 108,
+      "titulo": "¿Qué significa este rumor?",
+      "audio": "audio/101to150/108. Que significa éste rumor_.m4a",
+      "partitura": "partiduras/101to150/108_que_significa_este_rumor.pdf"
+    },
+    "109": {
+      "numero": 109,
+      "titulo": "De Jesús el nombre guarda",
+      "audio": "audio/101to150/109. De jesus el nombre guarda_.m4a",
+      "partitura": "partiduras/101to150/109_de_jesus_el_nombre_guarda.pdf"
+    },
+    "110": {
+      "numero": 110,
+      "titulo": "Noventa y nueve ovejas son",
+      "audio": "audio/101to150/110. Noventa y nueve oveja son_.m4a",
+      "partitura": "partiduras/101to150/110_noventa_y_nueve_ovejas_son.pdf"
+    },
+    "111": {
+      "numero": 111,
+      "titulo": "Llaman, llaman, ¿quién va allá?",
+      "audio": "audio/101to150/111. Llaman, llaman, quien va allá_.m4a",
+      "partitura": "partiduras/101to150/111_llaman_llaman_quien_va_alla.pdf"
+    },
+    "112": {
+      "numero": 112,
+      "titulo": "Acogida da Jesús",
+      "audio": "audio/101to150/112. Acogida da jesus_.m4a",
+      "partitura": "partiduras/101to150/112_acogida_da_jesus.pdf"
+    },
+    "113": {
+      "numero": 113,
+      "titulo": "Tentado no cedas",
+      "audio": "audio/101to150/113. tentado no cedas_.m4a",
+      "partitura": "partiduras/101to150/113_tentado_no_cedas.pdf"
+    },
+    "114": {
+      "numero": 114,
+      "titulo": "Salvo en los tiernos brazos",
+      "audio": "audio/101to150/114. salvos en los tiernos brazos_.m4a",
+      "partitura": "partiduras/101to150/114_salvo_en_los_tiernos_brazos.pdf"
+    },
+    "115": {
+      "numero": 115,
+      "titulo": "Día feliz cuando escogí",
+      "audio": "audio/101to150/115. Día feliz cuando escogí_.m4a",
+      "partitura": "partiduras/101to150/115_dia_feliz_cuando_escogi.pdf"
+    },
+    "116": {
+      "numero": 116,
+      "titulo": "¡Trabajad!, ¡Trabajad!",
+      "audio": "audio/101to150/116. Trabajad Trabajad_.m4a",
+      "partitura": "partiduras/101to150/116_trabajad_trabajad.pdf"
+    },
+    "117": {
+      "numero": 117,
+      "titulo": "Meditar en Jesús",
+      "audio": "audio/101to150/117. Meditar en jesus_.m4a",
+      "partitura": "partiduras/101to150/117_meditar_en_jesus.pdf"
+    },
+    "118": {
+      "numero": 118,
+      "titulo": "Firmes y adelante",
+      "audio": "audio/101to150/118. Firmes y adelante_.m4a",
+      "partitura": "partiduras/101to150/118_firmes_y_adelante.pdf"
+    },
+    "119": {
+      "numero": 119,
+      "titulo": "Quisiera yo ser ángel",
+      "audio": "audio/101to150/119. Quisiera yo se Angel_.m4a",
+      "partitura": "partiduras/101to150/119_quisiera_yo_ser_angel.pdf"
+    },
+    "120": {
+      "numero": 120,
+      "titulo": "Del trono santo en derredor",
+      "audio": "audio/101to150/120. Del trono santo_.m4a",
+      "partitura": "partiduras/101to150/120_del_trono_santo_en_derredor.pdf"
+    },
+    "121": {
+      "numero": 121,
+      "titulo": "En la célica morada",
+      "audio": "audio/101to150/121. En la célica moradas_.m4a",
+      "partitura": "partiduras/101to150/121_en_la_celica_morada.pdf"
+    },
+    "122": {
+      "numero": 122,
+      "titulo": "¡Dios eterno! en tu presencia",
+      "audio": "audio/101to150/122. Dios eterno_.m4a",
+      "partitura": "partiduras/101to150/122_dios_eterno_en_tu_presencia.pdf"
+    },
+    "123": {
+      "numero": 123,
+      "titulo": "Lejos de mi Padre Dios",
+      "audio": "audio/101to150/123. Lejos de mi padre Díos_.m4a",
+      "partitura": "partiduras/101to150/123_lejos_de_mi_padre_dios.pdf"
+    },
+    "124": {
+      "numero": 124,
+      "titulo": "Ved que acercándose el día va",
+      "audio": "audio/101to150/124. Ved que acercándose el día vá.m4a",
+      "partitura": "partiduras/101to150/124_ved_que_acercandose_el_dia_va.pdf"
+    },
+    "125": {
+      "numero": 125,
+      "titulo": "Oh soldados de los cielos",
+      "audio": "audio/101to150/125. Oh soldado de los cielos_.m4a",
+      "partitura": "partiduras/101to150/125_oh_soldados_de_los_cielos.pdf"
+    },
+    "126": {
+      "numero": 126,
+      "titulo": "¿Te sientes casi resuelto ya?",
+      "audio": "audio/101to150/126. Te sientes casi resuelto ya_.m4a",
+      "partitura": "partiduras/101to150/126_te_sientes_casi_resuelto_ya.pdf"
+    },
+    "127": {
+      "numero": 127,
+      "titulo": "A Jesucristo ven sin tardar",
+      "audio": "audio/101to150/127. A Jesucristo ven sin tardar.m4a",
+      "partitura": "partiduras/101to150/127_a_jesucristo_ven_sin_tardar.pdf"
+    },
+    "128": {
+      "numero": 128,
+      "titulo": "Dulces momentos consoladores",
+      "audio": "audio/101to150/128. Dulces momentos_.m4a",
+      "partitura": "partiduras/101to150/128_dulces_momentos_consoladores.pdf"
+    },
+    "129": {
+      "numero": 129,
+      "titulo": "Dad a Dios inmortal alabanza",
+      "audio": "audio/101to150/129. Dad a Dios Inmortal Alabanza_.m4a",
+      "partitura": "partiduras/101to150/129_dad_a_dios_inmortal_alabanza.pdf"
+    },
+    "130": {
+      "numero": 130,
+      "titulo": "Dicha grande es la del hombre",
+      "audio": "audio/101to150/130. Dicha grande es la del Hombre_.m4a",
+      "partitura": "partiduras/101to150/130_dicha_grande_es_la_del_hombre.pdf"
+    },
+    "131": {
+      "numero": 131,
+      "titulo": "Salvo navego en la nave",
+      "audio": "audio/101to150/131. Salvo navego en la nave_.m4a",
+      "partitura": "partiduras/101to150/131_salvo_navego_en_la_nave.pdf"
+    },
+    "132": {
+      "numero": 132,
+      "titulo": "Más que vencer",
+      "audio": "audio/101to150/132. Más que vencer, tal es nuestra divisa_.m4a",
+      "partitura": "partiduras/101to150/132_mas_que_vencer.pdf"
+    },
+    "133": {
+      "numero": 133,
+      "titulo": "Para todo viajero",
+      "audio": "audio/101to150/133. Para todo viajero_.m4a",
+      "partitura": "partiduras/101to150/133_para_todo_viajero.pdf"
+    },
+    "134": {
+      "numero": 134,
+      "titulo": "Salvador, mi bien eterno",
+      "audio": "audio/101to150/134. Salvador mi bien eterno_.m4a",
+      "partitura": "partiduras/101to150/134_salvador_mi_bien_eterno.pdf"
+    },
+    "135": {
+      "numero": 135,
+      "titulo": "A Jesucristo quiero allegarme",
+      "audio": "audio/101to150/135. A Jesucristo ven sin tardar_.m4a",
+      "partitura": "partiduras/101to150/135_a_jesucristo_quiero_allegarme.pdf"
+    },
+    "136": {
+      "numero": 136,
+      "titulo": "Gozo la Santa Palabra leer",
+      "audio": "audio/101to150/136. Gozo la santa palabra leer_.m4a",
+      "partitura": "partiduras/101to150/136_gozo_la_santa_palabra_leer.pdf"
+    },
+    "137": {
+      "numero": 137,
+      "titulo": "Dad loor a Dios",
+      "audio": "audio/101to150/137. Dad moor a Dios.m4a",
+      "partitura": "partiduras/101to150/137_dad_loor_a_dios.pdf"
+    },
+    "138": {
+      "numero": 138,
+      "titulo": "Honra al hombre de valor",
+      "audio": "audio/101to150/138. Honra al hombre de valor.m4a",
+      "partitura": "partiduras/101to150/138_honra_al_hombre_de_valor.pdf"
+    },
+    "139": {
+      "numero": 139,
+      "titulo": "Sabes dónde hay una fuente",
+      "audio": "audio/101to150/139. Sabes donde hay una fuente_.m4a",
+      "partitura": "partiduras/101to150/139_sabes_donde_hay_una_fuente.pdf"
+    },
+    "140": {
+      "numero": 140,
+      "titulo": "Tocad trompeta ya",
+      "audio": "audio/101to150/140. Tocad trompeta ya_.m4a",
+      "partitura": "partiduras/101to150/140_tocad_trompeta_ya.pdf"
+    },
+    "141": {
+      "numero": 141,
+      "titulo": "Sagrado es el amor",
+      "audio": "audio/101to150/141. Sagrado es el amor_.m4a",
+      "partitura": "partiduras/101to150/141_sagrado_es_el_amor.pdf"
+    },
+    "142": {
+      "numero": 142,
+      "titulo": "Siempre aquí reposaré",
+      "audio": "audio/101to150/142. Siempre aquí Reposaré_.m4a",
+      "partitura": "partiduras/101to150/142_siempre_aqui_reposare.pdf"
+    },
+    "143": {
+      "numero": 143,
+      "titulo": "A Cristo doy mi canto",
+      "audio": "audio/101to150/143. A cristo doy mi canto_.m4a",
+      "partitura": "partiduras/101to150/143_a_cristo_doy_mi_canto.pdf"
+    },
+    "144": {
+      "numero": 144,
+      "titulo": "¡Gloria a Dios! porque su gracia",
+      "audio": "audio/101to150/144. Gloria a Díos por su gracia abundó_.m4a",
+      "partitura": "partiduras/101to150/144_gloria_a_dios_porque_su_gracia.pdf"
+    },
+    "145": {
+      "numero": 145,
+      "titulo": "Yo escucho, buen Jesús",
+      "audio": "audio/101to150/145. Yo escucho buen jesus_.m4a",
+      "partitura": "partiduras/101to150/145_yo_escucho_buen_jesus.pdf"
+    },
+    "146": {
+      "numero": 146,
+      "titulo": "¿Qué me importan del mundo las penas",
+      "audio": "audio/101to150/146. Que me importan del mundo las penas_.m4a",
+      "partitura": "partiduras/101to150/146_que_me_importan_del_mundo_las_penas.pdf"
+    },
+    "147": {
+      "numero": 147,
+      "titulo": "Dejé mis penas todas a Jesús",
+      "audio": "audio/101to150/147. Deje mis Penas todas_.m4a",
+      "partitura": "partiduras/101to150/147_deje_mis_penas_todas_a_jesus.pdf"
+    },
+    "148": {
+      "numero": 148,
+      "titulo": "Todos los que tengan sed",
+      "audio": "audio/101to150/148. Todos los que tengan sed_.m4a",
+      "partitura": "partiduras/101to150/148_todos_los_que_tengan_sed.pdf"
+    },
+    "149": {
+      "numero": 149,
+      "titulo": "Bellas canciones perennes",
+      "audio": "audio/101to150/149. Bellas canciones perennes.m4a",
+      "partitura": "partiduras/101to150/149_bellas_canciones_perennes.pdf"
+    },
+    "150": {
+      "numero": 150,
+      "titulo": "Gloria a nuestro Salvador",
+      "audio": "audio/101to150/150. Gloria a Nuestro Salvador_.m4a",
+      "partitura": "partiduras/101to150/150_gloria_a_nuestro_salvador.pdf"
+    },
+    "151": {
+      "numero": 151,
+      "titulo": "De mi tristeza y esclavitud",
+      "audio": null,
+      "partitura": "partiduras/151to200/151_de_mi_tristeza_y_esclavitud.pdf"
+    },
+    "152": {
+      "numero": 152,
+      "titulo": "Astro más bello",
+      "audio": null,
+      "partitura": "partiduras/151to200/152_astro_mas_bello.pdf"
+    },
+    "153": {
+      "numero": 153,
+      "titulo": "Tú dejaste tu trono",
+      "audio": null,
+      "partitura": "partiduras/151to200/153_tu_dejaste_tu_trono.pdf"
+    },
+    "154": {
+      "numero": 154,
+      "titulo": "Venid, niños todos",
+      "audio": null,
+      "partitura": "partiduras/151to200/154_venid_ninos_todos.pdf"
+    },
+    "155": {
+      "numero": 155,
+      "titulo": "Con voz benigna",
+      "audio": null,
+      "partitura": "partiduras/151to200/155_con_voz_benigna.pdf"
+    },
+    "156": {
+      "numero": 156,
+      "titulo": "Señor, en Ti yo creo",
+      "audio": null,
+      "partitura": "partiduras/151to200/156_senor_en_ti_yo_creo.pdf"
+    },
+    "157": {
+      "numero": 157,
+      "titulo": "Bendita hora de oración",
+      "audio": null,
+      "partitura": "partiduras/151to200/157_bendita_hora_de_oracion.pdf"
+    },
+    "158": {
+      "numero": 158,
+      "titulo": "Castillo fuerte es nuestro Dios",
+      "audio": null,
+      "partitura": "partiduras/151to200/158_castillo_fuerte_es_nuestro_dios.pdf"
+    },
+    "159": {
+      "numero": 159,
+      "titulo": "¡A la luz, a la luz!",
+      "audio": null,
+      "partitura": "partiduras/151to200/159_a_la_luz_a_la_luz.pdf"
+    },
+    "160": {
+      "numero": 160,
+      "titulo": "La débil cuerda cederá",
+      "audio": null,
+      "partitura": "partiduras/151to200/160_la_debil_cuerda_cedera.pdf"
+    },
+    "161": {
+      "numero": 161,
+      "titulo": "Dios os guarde en su santo amor",
+      "audio": null,
+      "partitura": "partiduras/151to200/161_dios_os_guarde_en_su_santo_amor.pdf"
+    },
+    "162": {
+      "numero": 162,
+      "titulo": "Cristo guárdanos ahora",
+      "audio": null,
+      "partitura": "partiduras/151to200/162_cristo_guardanos_ahora.pdf"
+    },
+    "163": {
+      "numero": 163,
+      "titulo": "Francas las puertas encontrarán",
+      "audio": null,
+      "partitura": "partiduras/151to200/163_francas_las_puertas_encontraran.pdf"
+    },
+    "164": {
+      "numero": 164,
+      "titulo": "Miré con ansia en derredor",
+      "audio": null,
+      "partitura": "partiduras/151to200/164_mire_con_ansia_en_derredor.pdf"
+    },
+    "165": {
+      "numero": 165,
+      "titulo": "Más santidad dame",
+      "audio": null,
+      "partitura": "partiduras/151to200/165_mas_santidad_dame.pdf"
+    },
+    "166": {
+      "numero": 166,
+      "titulo": "Yo espero la mañana",
+      "audio": null,
+      "partitura": "partiduras/151to200/166_yo_espero_la_manana.pdf"
+    },
+    "167": {
+      "numero": 167,
+      "titulo": "¡Oh! vuelve, vuelve pecador",
+      "audio": null,
+      "partitura": "partiduras/151to200/167_oh_vuelve_vuelve_pecador.pdf"
+    },
+    "168": {
+      "numero": 168,
+      "titulo": "Allí, en la cruz",
+      "audio": null,
+      "partitura": "partiduras/151to200/168_alli_en_la_cruz.pdf"
+    },
+    "169": {
+      "numero": 169,
+      "titulo": "Mi Padre es rico",
+      "audio": null,
+      "partitura": "partiduras/151to200/169_mi_padre_es_rico.pdf"
+    },
+    "170": {
+      "numero": 170,
+      "titulo": "¡Adelante, vamos! luchando",
+      "audio": null,
+      "partitura": "partiduras/151to200/170_adelante_vamos_luchando.pdf"
+    },
+    "171": {
+      "numero": 171,
+      "titulo": "Jesús es mi amigo",
+      "audio": null,
+      "partitura": "partiduras/151to200/171_jesus_es_mi_amigo.pdf"
+    },
+    "172": {
+      "numero": 172,
+      "titulo": "Pecadores extraviados",
+      "audio": null,
+      "partitura": "partiduras/151to200/172_pecadores_extraviados.pdf"
+    },
+    "173": {
+      "numero": 173,
+      "titulo": "¡A la batalla y a la victoria!",
+      "audio": null,
+      "partitura": "partiduras/151to200/173_a_la_batalla_y_a_la_victoria.pdf"
+    },
+    "174": {
+      "numero": 174,
+      "titulo": "Alma que triste, llorando",
+      "audio": null,
+      "partitura": "partiduras/151to200/174_alma_que_triste_llorando.pdf"
+    },
+    "175": {
+      "numero": 175,
+      "titulo": "Pacientemente espera Jesús",
+      "audio": null,
+      "partitura": "partiduras/151to200/175_pacientemente_espera_jesus.pdf"
+    },
+    "176": {
+      "numero": 176,
+      "titulo": "¡Salvado, tan gran privilegio!",
+      "audio": null,
+      "partitura": "partiduras/151to200/176_salvado_tan_gran_privilegio.pdf"
+    },
+    "177": {
+      "numero": 177,
+      "titulo": "Te alabamos, oh Dios",
+      "audio": null,
+      "partitura": "partiduras/151to200/177_te_alabamos_oh_dios.pdf"
+    },
+    "178": {
+      "numero": 178,
+      "titulo": "Cuando yo contemplé la cruz",
+      "audio": null,
+      "partitura": "partiduras/151to200/178_cuando_yo_contemple_la_cruz.pdf"
+    },
+    "179": {
+      "numero": 179,
+      "titulo": "He oído de un bello paraíso",
+      "audio": null,
+      "partitura": "partiduras/151to200/179_he_oido_de_un_bello_paraiso.pdf"
+    },
+    "180": {
+      "numero": 180,
+      "titulo": "Ha pasado el día",
+      "audio": null,
+      "partitura": "partiduras/151to200/180_ha_pasado_el_dia.pdf"
+    },
+    "181": {
+      "numero": 181,
+      "titulo": "Cuando cesaren mis penas aquí",
+      "audio": null,
+      "partitura": "partiduras/151to200/181_cuando_cesaren_mis_penas_aqui.pdf"
+    },
+    "182": {
+      "numero": 182,
+      "titulo": "Si al fiero enemigo temes combatir",
+      "audio": null,
+      "partitura": "partiduras/151to200/182_si_al_fiero_enemigo_temes_combatir.pdf"
+    },
+    "183": {
+      "numero": 183,
+      "titulo": "Un vivo anhelo tengo yo",
+      "audio": null,
+      "partitura": "partiduras/151to200/183_un_vivo_anhelo_tengo_yo.pdf"
+    },
+    "184": {
+      "numero": 184,
+      "titulo": "Cristo Jesús es un fiel amigo",
+      "audio": null,
+      "partitura": "partiduras/151to200/184_cristo_jesus_es_un_fiel_amigo.pdf"
+    },
+    "185": {
+      "numero": 185,
+      "titulo": "Más de Jesús quiero aprender",
+      "audio": null,
+      "partitura": "partiduras/151to200/185_mas_de_jesus_quiero_aprender.pdf"
+    },
+    "186": {
+      "numero": 186,
+      "titulo": "Cual faro en el mar",
+      "audio": null,
+      "partitura": "partiduras/151to200/186_cual_faro_en_el_mar.pdf"
+    },
+    "187": {
+      "numero": 187,
+      "titulo": "Avívanos Señor",
+      "audio": null,
+      "partitura": "partiduras/151to200/187_avivanos_senor.pdf"
+    },
+    "188": {
+      "numero": 188,
+      "titulo": "Si siembras de flores tu campo",
+      "audio": null,
+      "partitura": "partiduras/151to200/188_si_siembras_de_flores_tu_campo.pdf"
+    },
+    "189": {
+      "numero": 189,
+      "titulo": "Si en esta noche vieras al Señor",
+      "audio": null,
+      "partitura": "partiduras/151to200/189_si_en_esta_noche_vieras_al_senor.pdf"
+    },
+    "190": {
+      "numero": 190,
+      "titulo": "En su amorosa compasión",
+      "audio": null,
+      "partitura": "partiduras/151to200/190_en_su_amorosa_compasion.pdf"
+    },
+    "191": {
+      "numero": 191,
+      "titulo": "Consagrarme todo entero",
+      "audio": null,
+      "partitura": "partiduras/151to200/191_consagrarme_todo_entero.pdf"
+    },
+    "192": {
+      "numero": 192,
+      "titulo": "Nada he traído; nada poseí",
+      "audio": null,
+      "partitura": "partiduras/151to200/192_nada_he_traido_nada_posei.pdf"
+    },
+    "193": {
+      "numero": 193,
+      "titulo": "Escuchad el santo coro",
+      "audio": null,
+      "partitura": "partiduras/151to200/193_escuchad_el_santo_coro.pdf"
+    },
+    "194": {
+      "numero": 194,
+      "titulo": "Cara a cara ver espero",
+      "audio": null,
+      "partitura": "partiduras/151to200/194_cara_a_cara_ver_espero.pdf"
+    },
+    "195": {
+      "numero": 195,
+      "titulo": "A cualquiera parte",
+      "audio": null,
+      "partitura": "partiduras/151to200/195_a_cualquiera_parte.pdf"
+    },
+    "196": {
+      "numero": 196,
+      "titulo": "Cuando combatido por la adversidad",
+      "audio": null,
+      "partitura": "partiduras/151to200/196_cuando_combatido_por_la_adversidad.pdf"
+    },
+    "197": {
+      "numero": 197,
+      "titulo": "La cruz no será más pesada",
+      "audio": null,
+      "partitura": "partiduras/151to200/197_la_cruz_no_sera_mas_pesada.pdf"
+    },
+    "198": {
+      "numero": 198,
+      "titulo": "Lleno de angustia y temores",
+      "audio": null,
+      "partitura": "partiduras/151to200/198_lleno_de_angustia_y_temores.pdf"
+    },
+    "199": {
+      "numero": 199,
+      "titulo": "Digno es el Cordero",
+      "audio": null,
+      "partitura": "partiduras/151to200/199_digno_es_el_cordero.pdf"
+    },
+    "200": {
+      "numero": 200,
+      "titulo": "Cuál nocturno y dulce son",
+      "audio": null,
+      "partitura": "partiduras/151to200/200_cual_nocturno_y_dulce_son.pdf"
+    },
+    "201": {
+      "numero": 201,
+      "titulo": "Jerusalén de arriba",
+      "audio": null,
+      "partitura": "partiduras/201to250/201_jerusalen_de_arriba.pdf"
+    },
+    "202": {
+      "numero": 202,
+      "titulo": "Mirad al hijo pródigo",
+      "audio": null,
+      "partitura": "partiduras/201to250/202_mirad_al_hijo_prodigo.pdf"
+    },
+    "203": {
+      "numero": 203,
+      "titulo": "Soy extranjero aquí",
+      "audio": null,
+      "partitura": "partiduras/201to250/203_soy_extranjero_aqui.pdf"
+    },
+    "204": {
+      "numero": 204,
+      "titulo": "Cuando Dios a las huestes de Israel",
+      "audio": null,
+      "partitura": "partiduras/201to250/204_cuando_dios_a_las_huestes_de_israel.pdf"
+    },
+    "205": {
+      "numero": 205,
+      "titulo": "Oveja extraviada",
+      "audio": null,
+      "partitura": "partiduras/201to250/205_oveja_extraviada.pdf"
+    },
+    "206": {
+      "numero": 206,
+      "titulo": "Vé, vé oh Sion",
+      "audio": null,
+      "partitura": "partiduras/201to250/206_ve_ve_oh_sion.pdf"
+    },
+    "207": {
+      "numero": 207,
+      "titulo": "Tus pies la senda han extraviado",
+      "audio": null,
+      "partitura": "partiduras/201to250/207_tus_pies_la_senda_han_extraviado.pdf"
+    },
+    "208": {
+      "numero": 208,
+      "titulo": "Cristo busca limpios corazones",
+      "audio": null,
+      "partitura": "partiduras/201to250/208_cristo_busca_limpios_corazones.pdf"
+    },
+    "209": {
+      "numero": 209,
+      "titulo": "Cuando vengan pruebas",
+      "audio": null,
+      "partitura": "partiduras/201to250/209_cuando_vengan_pruebas.pdf"
+    },
+    "210": {
+      "numero": 210,
+      "titulo": "Dios nos ha dado promesas",
+      "audio": null,
+      "partitura": "partiduras/201to250/210_dios_nos_ha_dado_promesas.pdf"
+    },
+    "211": {
+      "numero": 211,
+      "titulo": "El Señor Resucitó: ¡Aleluya!",
+      "audio": null,
+      "partitura": "partiduras/201to250/211_el_senor_resucito_aleluya.pdf"
+    },
+    "212": {
+      "numero": 212,
+      "titulo": "Santo Espíritu desciende",
+      "audio": null,
+      "partitura": "partiduras/201to250/212_santo_espiritu_desciende.pdf"
+    },
+    "213": {
+      "numero": 213,
+      "titulo": "Cuando en mí todo acabare",
+      "audio": null,
+      "partitura": "partiduras/201to250/213_cuando_en_mi_todo_acabare.pdf"
+    },
+    "214": {
+      "numero": 214,
+      "titulo": "Unánimes, junto a la cruz",
+      "audio": null,
+      "partitura": "partiduras/201to250/214_unanimes_junto_a_la_cruz.pdf"
+    },
+    "215": {
+      "numero": 215,
+      "titulo": "Un poco, un poquito",
+      "audio": null,
+      "partitura": "partiduras/201to250/215_un_poco_un_poquito.pdf"
+    },
+    "216": {
+      "numero": 216,
+      "titulo": "Mi espíritu, alma y cuerpo",
+      "audio": null,
+      "partitura": "partiduras/201to250/216_mi_espiritu_alma_y_cuerpo.pdf"
+    },
+    "217": {
+      "numero": 217,
+      "titulo": "Tú, en cuya presencia",
+      "audio": null,
+      "partitura": "partiduras/201to250/217_tu_en_cuya_presencia.pdf"
+    },
+    "218": {
+      "numero": 218,
+      "titulo": "Es Jesucristo la vida, la luz",
+      "audio": null,
+      "partitura": "partiduras/201to250/218_es_jesucristo_la_vida_la_luz.pdf"
+    },
+    "219": {
+      "numero": 219,
+      "titulo": "¿Qué ha quitado mi maldad?",
+      "audio": null,
+      "partitura": "partiduras/201to250/219_que_ha_quitado_mi_maldad.pdf"
+    },
+    "220": {
+      "numero": 220,
+      "titulo": "¡Oh! ven a la cruz",
+      "audio": null,
+      "partitura": "partiduras/201to250/220_oh_ven_a_la_cruz.pdf"
+    },
+    "221": {
+      "numero": 221,
+      "titulo": "Oyenos, Pastor divino",
+      "audio": null,
+      "partitura": "partiduras/201to250/221_oyenos_pastor_divino.pdf"
+    },
+    "222": {
+      "numero": 222,
+      "titulo": "Mi Redentor, el Rey de gloria",
+      "audio": null,
+      "partitura": "partiduras/201to250/222_mi_redentor_el_rey_de_gloria.pdf"
+    },
+    "223": {
+      "numero": 223,
+      "titulo": "Alabado el gran manantial",
+      "audio": null,
+      "partitura": "partiduras/201to250/223_alabado_el_gran_manantial.pdf"
+    },
+    "224": {
+      "numero": 224,
+      "titulo": "Pobre peregrino",
+      "audio": null,
+      "partitura": "partiduras/201to250/224_pobre_peregrino.pdf"
+    },
+    "225": {
+      "numero": 225,
+      "titulo": "Nuevas alegres",
+      "audio": null,
+      "partitura": "partiduras/201to250/225_nuevas_alegres.pdf"
+    },
+    "226": {
+      "numero": 226,
+      "titulo": "De Cristo, yo soy",
+      "audio": null,
+      "partitura": "partiduras/201to250/226_de_cristo_yo_soy.pdf"
+    },
+    "227": {
+      "numero": 227,
+      "titulo": "Soñé que el gran día del juicio",
+      "audio": null,
+      "partitura": "partiduras/201to250/227_sone_que_el_gran_dia_del_juicio.pdf"
+    },
+    "228": {
+      "numero": 228,
+      "titulo": "¿Has hallado en Cristo",
+      "audio": null,
+      "partitura": "partiduras/201to250/228_has_hallado_en_cristo.pdf"
+    },
+    "229": {
+      "numero": 229,
+      "titulo": "Cuando anuncie el arcángel",
+      "audio": null,
+      "partitura": "partiduras/201to250/229_cuando_anuncie_el_arcangel.pdf"
+    },
+    "230": {
+      "numero": 230,
+      "titulo": "Cantemos del divino amor",
+      "audio": null,
+      "partitura": "partiduras/201to250/230_cantemos_del_divino_amor.pdf"
+    },
+    "231": {
+      "numero": 231,
+      "titulo": "Preste oído el humano",
+      "audio": null,
+      "partitura": "partiduras/201to250/231_preste_oido_el_humano.pdf"
+    },
+    "232": {
+      "numero": 232,
+      "titulo": "¡A combatir!",
+      "audio": null,
+      "partitura": "partiduras/201to250/232_a_combatir.pdf"
+    },
+    "233": {
+      "numero": 233,
+      "titulo": "Un príncipe vino de noche a Jesús",
+      "audio": null,
+      "partitura": "partiduras/201to250/233_un_principe_vino_de_noche_a_jesus.pdf"
+    },
+    "234": {
+      "numero": 234,
+      "titulo": "Me hirió el pecado",
+      "audio": null,
+      "partitura": "partiduras/201to250/234_me_hirio_el_pecado.pdf"
+    },
+    "235": {
+      "numero": 235,
+      "titulo": "Honra y gloria al Padre eterno",
+      "audio": null,
+      "partitura": "partiduras/201to250/235_honra_y_gloria_al_padre_eterno.pdf"
+    },
+    "236": {
+      "numero": 236,
+      "titulo": "Ved al Cristo, Rey de gloria",
+      "audio": null,
+      "partitura": "partiduras/201to250/236_ved_al_cristo_rey_de_gloria.pdf"
+    },
+    "237": {
+      "numero": 237,
+      "titulo": "Hoy mi alma baña con su luz",
+      "audio": null,
+      "partitura": "partiduras/201to250/237_hoy_mi_alma_bana_con_su_luz.pdf"
+    },
+    "238": {
+      "numero": 238,
+      "titulo": "Vendrá el Señor y temblará la tierra",
+      "audio": null,
+      "partitura": "partiduras/201to250/238_vendra_el_senor_y_temblara_la_tierra.pdf"
+    },
+    "239": {
+      "numero": 239,
+      "titulo": "Marcharé en la luz de Dios",
+      "audio": null,
+      "partitura": "partiduras/201to250/239_marchare_en_la_luz_de_dios.pdf"
+    },
+    "240": {
+      "numero": 240,
+      "titulo": "Ama el Pastor sus ovejas",
+      "audio": null,
+      "partitura": "partiduras/201to250/240_ama_el_pastor_sus_ovejas.pdf"
+    },
+    "241": {
+      "numero": 241,
+      "titulo": "Abraham y a Sara Un hijo",
+      "audio": null,
+      "partitura": "partiduras/201to250/241_abraham_y_a_sara_un_hijo.pdf"
+    },
+    "242": {
+      "numero": 242,
+      "titulo": "En Cristo feliz es mi alma",
+      "audio": null,
+      "partitura": "partiduras/201to250/242_en_cristo_feliz_es_mi_alma.pdf"
+    },
+    "243": {
+      "numero": 243,
+      "titulo": "Pronto vendrá Jesucristo",
+      "audio": null,
+      "partitura": "partiduras/201to250/243_pronto_vendra_jesucristo.pdf"
+    },
+    "244": {
+      "numero": 244,
+      "titulo": "En la lucha, ¿Os sentís cansado?",
+      "audio": null,
+      "partitura": "partiduras/201to250/244_en_la_lucha_os_sentis_cansado.pdf"
+    },
+    "245": {
+      "numero": 245,
+      "titulo": "Muy cercano está el día",
+      "audio": null,
+      "partitura": "partiduras/201to250/245_muy_cercano_esta_el_dia.pdf"
+    },
+    "246": {
+      "numero": 246,
+      "titulo": "Que mi vida entera esté",
+      "audio": null,
+      "partitura": "partiduras/201to250/246_que_mi_vida_entera_este.pdf"
+    },
+    "247": {
+      "numero": 247,
+      "titulo": "Cantaré la maravilla",
+      "audio": null,
+      "partitura": "partiduras/201to250/247_cantare_la_maravilla.pdf"
+    },
+    "248": {
+      "numero": 248,
+      "titulo": "Cuando estés cansado y abatido",
+      "audio": null,
+      "partitura": "partiduras/201to250/248_cuando_estes_cansado_y_abatido.pdf"
+    },
+    "249": {
+      "numero": 249,
+      "titulo": "¡Oh! jamás nos cansaremos",
+      "audio": null,
+      "partitura": "partiduras/201to250/249_oh_jamas_nos_cansaremos.pdf"
+    },
+    "250": {
+      "numero": 250,
+      "titulo": "No esperes sólo hechos",
+      "audio": null,
+      "partitura": "partiduras/201to250/250_no_esperes_solo_hechos.pdf"
+    },
+    "251": {
+      "numero": 251,
+      "titulo": "Soldados santos del Señor",
+      "audio": null,
+      "partitura": "partiduras/251to300/251_soldados_santos_del_senor.pdf"
+    },
+    "252": {
+      "numero": 252,
+      "titulo": "Cristo es mi dulce Salvador",
+      "audio": null,
+      "partitura": "partiduras/251to300/252_cristo_es_mi_dulce_salvador.pdf"
+    },
+    "253": {
+      "numero": 253,
+      "titulo": "Si estás tú triste",
+      "audio": null,
+      "partitura": "partiduras/251to300/253_si_estas_tu_triste.pdf"
+    },
+    "254": {
+      "numero": 254,
+      "titulo": "En el fondo de mi alma",
+      "audio": null,
+      "partitura": "partiduras/251to300/254_en_el_fondo_de_mi_alma.pdf"
+    },
+    "255": {
+      "numero": 255,
+      "titulo": "A prepararnos moradas",
+      "audio": null,
+      "partitura": "partiduras/251to300/255_a_prepararnos_moradas.pdf"
+    },
+    "256": {
+      "numero": 256,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/251to300/himno_256.pdf",
+      "subhimnos": [
+        {
+          "subnumero": 1,
+          "titulo": "Yo puedo, resuelto ahora creer"
+        },
+        {
+          "subnumero": 2,
+          "titulo": "No existe tesoro en mi corazón"
+        },
+        {
+          "subnumero": 3,
+          "titulo": "Aleluya al Cordero de Dios"
+        },
+        {
+          "subnumero": 4,
+          "titulo": "Tú eres santo"
+        },
+        {
+          "subnumero": 5,
+          "titulo": "Gloria al Señor, gloria al Señor"
+        },
+        {
+          "subnumero": 6,
+          "titulo": "¡Aleluya a la sangre del Cordero!"
+        },
+        {
+          "subnumero": 7,
+          "titulo": "Yo creo, sí, yo creo"
+        },
+        {
+          "subnumero": 8,
+          "titulo": "Es Jesús el mejor amigo"
+        },
+        {
+          "subnumero": 9,
+          "titulo": "A tus pies postrado estoy"
+        },
+        {
+          "subnumero": 10,
+          "titulo": "Al Padre, Hijo Redentor"
+        },
+        {
+          "subnumero": 11,
+          "titulo": "Ven, oh, ven a Cristo"
+        },
+        {
+          "subnumero": 12,
+          "titulo": "Mi hermano se ha ido"
+        },
+        {
+          "subnumero": 13,
+          "titulo": "En el cielo una morada"
+        }
+      ]
+    },
+    "257": {
+      "numero": 257,
+      "titulo": "En Jesucristo, mártir de paz",
+      "audio": null,
+      "partitura": "partiduras/251to300/257_en_jesucristo_martir_de_paz.pdf"
+    },
+    "258": {
+      "numero": 258,
+      "titulo": "Mensajeros del Maestro",
+      "audio": null,
+      "partitura": "partiduras/251to300/258_mensajeros_del_maestro.pdf"
+    },
+    "259": {
+      "numero": 259,
+      "titulo": "Cuán glorioso es el cambio",
+      "audio": null,
+      "partitura": "partiduras/251to300/259_cuan_glorioso_es_el_cambio.pdf"
+    },
+    "260": {
+      "numero": 260,
+      "titulo": "Hasta cuándo, Señor, yo te pido",
+      "audio": null,
+      "partitura": "partiduras/251to300/260_hasta_cuando_senor_yo_te_pido.pdf"
+    },
+    "261": {
+      "numero": 261,
+      "titulo": "Nítido rayo por Cristo",
+      "audio": null,
+      "partitura": "partiduras/251to300/261_nitido_rayo_por_cristo.pdf"
+    },
+    "262": {
+      "numero": 262,
+      "titulo": "Guerreros fieles somos",
+      "audio": null,
+      "partitura": "partiduras/251to300/262_guerreros_fieles_somos.pdf"
+    },
+    "263": {
+      "numero": 263,
+      "titulo": "¿Quién a Cristo quiere",
+      "audio": null,
+      "partitura": "partiduras/251to300/263_quien_a_cristo_quiere.pdf"
+    },
+    "264": {
+      "numero": 264,
+      "titulo": "Nuestra vida acabará",
+      "audio": null,
+      "partitura": "partiduras/251to300/264_nuestra_vida_acabara.pdf"
+    },
+    "265": {
+      "numero": 265,
+      "titulo": "¿Cómo puedes pecar sin temor?",
+      "audio": null,
+      "partitura": "partiduras/251to300/265_como_puedes_pecar_sin_temor.pdf"
+    },
+    "266": {
+      "numero": 266,
+      "titulo": "Hay quien vele mis pisadas",
+      "audio": null,
+      "partitura": "partiduras/251to300/266_hay_quien_vele_mis_pisadas.pdf"
+    },
+    "267": {
+      "numero": 267,
+      "titulo": "Hermano dinos hoy",
+      "audio": null,
+      "partitura": "partiduras/251to300/267_hermano_dinos_hoy.pdf"
+    },
+    "268": {
+      "numero": 268,
+      "titulo": "Cristo quiere que yo brille",
+      "audio": null,
+      "partitura": "partiduras/251to300/268_cristo_quiere_que_yo_brille.pdf"
+    },
+    "269": {
+      "numero": 269,
+      "titulo": "Cuán hermosos son los pies",
+      "audio": null,
+      "partitura": "partiduras/251to300/269_cuan_hermosos_son_los_pies.pdf"
+    },
+    "270": {
+      "numero": 270,
+      "titulo": "Oíd, oíd lo que nos manda el Salvador",
+      "audio": null,
+      "partitura": "partiduras/251to300/270_oid_oid_lo_que_nos_manda_el_salvador.pdf"
+    },
+    "271": {
+      "numero": 271,
+      "titulo": "Todo aquel que quiera",
+      "audio": null,
+      "partitura": "partiduras/251to300/271_todo_aquel_que_quiera.pdf"
+    },
+    "272": {
+      "numero": 272,
+      "titulo": "Uno por uno llegando están",
+      "audio": null,
+      "partitura": "partiduras/251to300/272_uno_por_uno_llegando_estan.pdf"
+    },
+    "273": {
+      "numero": 273,
+      "titulo": "Cristo me ayuda por El a vivir",
+      "audio": null,
+      "partitura": "partiduras/251to300/273_cristo_me_ayuda_por_el_a_vivir.pdf"
+    },
+    "274": {
+      "numero": 274,
+      "titulo": "Lejos, allende los mares",
+      "audio": null,
+      "partitura": "partiduras/251to300/274_lejos_allende_los_mares.pdf"
+    },
+    "275": {
+      "numero": 275,
+      "titulo": "Comisionados del Señor",
+      "audio": null,
+      "partitura": "partiduras/251to300/275_comisionados_del_senor.pdf"
+    },
+    "276": {
+      "numero": 276,
+      "titulo": "Por fe en Jesús, el Salvador",
+      "audio": null,
+      "partitura": "partiduras/251to300/276_por_fe_en_jesus_el_salvador.pdf"
+    },
+    "277": {
+      "numero": 277,
+      "titulo": "Enrolado estoy",
+      "audio": null,
+      "partitura": "partiduras/251to300/277_enrolado_estoy.pdf"
+    },
+    "278": {
+      "numero": 278,
+      "titulo": "Despertad soldados bravos",
+      "audio": null,
+      "partitura": "partiduras/251to300/278_despertad_soldados_bravos.pdf"
+    },
+    "279": {
+      "numero": 279,
+      "titulo": "Cautivo era de Satán",
+      "audio": null,
+      "partitura": "partiduras/251to300/279_cautivo_era_de_satan.pdf"
+    },
+    "280": {
+      "numero": 280,
+      "titulo": "¡Oh! Cristo amado",
+      "audio": null,
+      "partitura": "partiduras/251to300/280_oh_cristo_amado.pdf"
+    },
+    "281": {
+      "numero": 281,
+      "titulo": "¿Cómo podré estar triste?",
+      "audio": null,
+      "partitura": "partiduras/251to300/281_como_podre_estar_triste.pdf"
+    },
+    "282": {
+      "numero": 282,
+      "titulo": "Pecador sin esperanza",
+      "audio": null,
+      "partitura": "partiduras/251to300/282_pecador_sin_esperanza.pdf"
+    },
+    "283": {
+      "numero": 283,
+      "titulo": "En tinieblas de maldad",
+      "audio": null,
+      "partitura": "partiduras/251to300/283_en_tinieblas_de_maldad.pdf"
+    },
+    "284": {
+      "numero": 284,
+      "titulo": "Caminando, caminando",
+      "audio": null,
+      "partitura": "partiduras/251to300/284_caminando_caminando.pdf"
+    },
+    "285": {
+      "numero": 285,
+      "titulo": "¡Oh! ¡Jóvenes venid!",
+      "audio": null,
+      "partitura": "partiduras/251to300/285_oh_jovenes_venid.pdf"
+    },
+    "286": {
+      "numero": 286,
+      "titulo": "Adios, mis hermanos",
+      "audio": null,
+      "partitura": "partiduras/251to300/286_adios_mis_hermanos.pdf"
+    },
+    "287": {
+      "numero": 287,
+      "titulo": "Ando con gozo",
+      "audio": null,
+      "partitura": "partiduras/251to300/287_ando_con_gozo.pdf"
+    },
+    "288": {
+      "numero": 288,
+      "titulo": "Al pecador, Cristo llama",
+      "audio": null,
+      "partitura": "partiduras/251to300/288_al_pecador_cristo_llama.pdf"
+    },
+    "289": {
+      "numero": 289,
+      "titulo": "Cantaré a Cristo",
+      "audio": null,
+      "partitura": "partiduras/251to300/289_cantare_a_cristo.pdf"
+    },
+    "290": {
+      "numero": 290,
+      "titulo": "Sembraré la simiente preciosa",
+      "audio": null,
+      "partitura": "partiduras/251to300/290_sembrare_la_simiente_preciosa.pdf"
+    },
+    "291": {
+      "numero": 291,
+      "titulo": "Jesús está conmigo",
+      "audio": null,
+      "partitura": "partiduras/251to300/291_jesus_esta_conmigo.pdf"
+    },
+    "292": {
+      "numero": 292,
+      "titulo": "Señor Jesús, escucha ya",
+      "audio": null,
+      "partitura": "partiduras/251to300/292_senor_jesus_escucha_ya.pdf"
+    },
+    "293": {
+      "numero": 293,
+      "titulo": "Cuál ciudad sobre un monte",
+      "audio": null,
+      "partitura": "partiduras/251to300/293_cual_ciudad_sobre_un_monte.pdf"
+    },
+    "294": {
+      "numero": 294,
+      "titulo": "En la guerra contra el pecado",
+      "audio": null,
+      "partitura": "partiduras/251to300/294_en_la_guerra_contra_el_pecado.pdf"
+    },
+    "295": {
+      "numero": 295,
+      "titulo": "A luchar sin temor",
+      "audio": null,
+      "partitura": "partiduras/251to300/295_a_luchar_sin_temor.pdf"
+    },
+    "296": {
+      "numero": 296,
+      "titulo": "¿Quieres ser salvo de toda maldad?",
+      "audio": null,
+      "partitura": "partiduras/251to300/296_quieres_ser_salvo_de_toda_maldad.pdf"
+    },
+    "297": {
+      "numero": 297,
+      "titulo": "En los cielos nuestra patria",
+      "audio": null,
+      "partitura": "partiduras/251to300/297_en_los_cielos_nuestra_patria.pdf"
+    },
+    "298": {
+      "numero": 298,
+      "titulo": "En la mansión do Cristo está",
+      "audio": null,
+      "partitura": "partiduras/251to300/298_en_la_mansion_do_cristo_esta.pdf"
+    },
+    "299": {
+      "numero": 299,
+      "titulo": "En un monte lejano",
+      "audio": null,
+      "partitura": "partiduras/251to300/299_en_un_monte_lejano.pdf"
+    },
+    "300": {
+      "numero": 300,
+      "titulo": "La mujer samaritana",
+      "audio": null,
+      "partitura": "partiduras/251to300/300_la_mujer_samaritana.pdf"
+    },
+    "301": {
+      "numero": 301,
+      "titulo": "La senda ancha dejaré",
+      "audio": null,
+      "partitura": "partiduras/301to350/301_la_senda_ancha_dejare.pdf"
+    },
+    "302": {
+      "numero": 302,
+      "titulo": "Alcemos, hermanos, las manos",
+      "audio": null,
+      "partitura": "partiduras/301to350/302_alcemos_hermanos_las_manos.pdf"
+    },
+    "303": {
+      "numero": 303,
+      "titulo": "El Señor Jesús está llamando",
+      "audio": null,
+      "partitura": "partiduras/301to350/303_el_senor_jesus_esta_llamando.pdf"
+    },
+    "304": {
+      "numero": 304,
+      "titulo": "Muchas cosas en los cielos",
+      "audio": null,
+      "partitura": "partiduras/301to350/304_muchas_cosas_en_los_cielos.pdf"
+    },
+    "305": {
+      "numero": 305,
+      "titulo": "Oh, santísimo, felicísimo",
+      "audio": null,
+      "partitura": "partiduras/301to350/305_oh_santisimo_felicisimo.pdf"
+    },
+    "306": {
+      "numero": 306,
+      "titulo": "¡Oh mi corazón rebosa de gozo!",
+      "audio": null,
+      "partitura": "partiduras/301to350/306_oh_mi_corazon_rebosa_de_gozo.pdf"
+    },
+    "307": {
+      "numero": 307,
+      "titulo": "Pienso ahora",
+      "audio": null,
+      "partitura": "partiduras/301to350/307_pienso_ahora.pdf"
+    },
+    "308": {
+      "numero": 308,
+      "titulo": "Quiero cantar a mi Rey Salvador",
+      "audio": null,
+      "partitura": "partiduras/301to350/308_quiero_cantar_a_mi_rey_salvador.pdf"
+    },
+    "309": {
+      "numero": 309,
+      "titulo": "¿Quién está de parte del buen salvador",
+      "audio": null,
+      "partitura": "partiduras/301to350/309_quien_esta_de_parte_del_buen_salvador.pdf"
+    },
+    "310": {
+      "numero": 310,
+      "titulo": "Yo quiero trabajar por mi Señor",
+      "audio": null,
+      "partitura": "partiduras/301to350/310_yo_quiero_trabajar_por_mi_senor.pdf"
+    },
+    "311": {
+      "numero": 311,
+      "titulo": "Cantan los ángeles",
+      "audio": null,
+      "partitura": "partiduras/301to350/311_cantan_los_angeles.pdf"
+    },
+    "312": {
+      "numero": 312,
+      "titulo": "A ti alma te digo: despierta",
+      "audio": null,
+      "partitura": "partiduras/301to350/312_a_ti_alma_te_digo_despierta.pdf"
+    },
+    "313": {
+      "numero": 313,
+      "titulo": "Si yo tuviera de la mañana",
+      "audio": null,
+      "partitura": "partiduras/301to350/313_si_yo_tuviera_de_la_manana.pdf"
+    },
+    "314": {
+      "numero": 314,
+      "titulo": "Arrolladas las neblinas",
+      "audio": null,
+      "partitura": "partiduras/301to350/314_arrolladas_las_neblinas.pdf"
+    },
+    "315": {
+      "numero": 315,
+      "titulo": "La venida de Cristo se acerca",
+      "audio": null,
+      "partitura": "partiduras/301to350/315_la_venida_de_cristo_se_acerca.pdf"
+    },
+    "316": {
+      "numero": 316,
+      "titulo": "Jesús te invita hoy pecador",
+      "audio": null,
+      "partitura": "partiduras/301to350/316_jesus_te_invita_hoy_pecador.pdf"
+    },
+    "317": {
+      "numero": 317,
+      "titulo": "Tan triste y tan lejos de Dios",
+      "audio": null,
+      "partitura": "partiduras/301to350/317_tan_triste_y_tan_lejos_de_dios.pdf"
+    },
+    "318": {
+      "numero": 318,
+      "titulo": "Un amigo tan dulce y amante",
+      "audio": null,
+      "partitura": "partiduras/301to350/318_un_amigo_tan_dulce_y_amante.pdf"
+    },
+    "319": {
+      "numero": 319,
+      "titulo": "Gloria al Señor de los cielos",
+      "audio": null,
+      "partitura": "partiduras/301to350/319_gloria_al_senor_de_los_cielos.pdf"
+    },
+    "320": {
+      "numero": 320,
+      "titulo": "En el Calvario horrenda cruz",
+      "audio": null,
+      "partitura": "partiduras/301to350/320_en_el_calvario_horrenda_cruz.pdf"
+    },
+    "321": {
+      "numero": 321,
+      "titulo": "Dios bendiga las almas unidas",
+      "audio": null,
+      "partitura": "partiduras/301to350/321_dios_bendiga_las_almas_unidas.pdf"
+    },
+    "322": {
+      "numero": 322,
+      "titulo": "Ven, ¡oh!, pródigo, ven",
+      "audio": null,
+      "partitura": "partiduras/301to350/322_ven_oh_prodigo_ven.pdf"
+    },
+    "323": {
+      "numero": 323,
+      "titulo": "Oh soldados de la cruz",
+      "audio": null,
+      "partitura": "partiduras/301to350/323_oh_soldados_de_la_cruz.pdf"
+    },
+    "324": {
+      "numero": 324,
+      "titulo": "Llegar quiero a la cima",
+      "audio": null,
+      "partitura": "partiduras/301to350/324_llegar_quiero_a_la_cima.pdf"
+    },
+    "325": {
+      "numero": 325,
+      "titulo": "Da lo mejor al maestro",
+      "audio": null,
+      "partitura": "partiduras/301to350/325_da_lo_mejor_al_maestro.pdf"
+    },
+    "326": {
+      "numero": 326,
+      "titulo": "Del cielo se apercibe",
+      "audio": null,
+      "partitura": "partiduras/301to350/326_del_cielo_se_apercibe.pdf"
+    },
+    "327": {
+      "numero": 327,
+      "titulo": "Hémoste ya edificado",
+      "audio": null,
+      "partitura": "partiduras/301to350/327_hemoste_ya_edificado.pdf"
+    },
+    "328": {
+      "numero": 328,
+      "titulo": "La casa de Dios está lista",
+      "audio": null,
+      "partitura": "partiduras/301to350/328_la_casa_de_dios_esta_lista.pdf"
+    },
+    "329": {
+      "numero": 329,
+      "titulo": "Alabemos al Eterno",
+      "audio": null,
+      "partitura": "partiduras/301to350/329_alabemos_al_eterno.pdf"
+    },
+    "330": {
+      "numero": 330,
+      "titulo": "Yo oigo decir que más allá",
+      "audio": null,
+      "partitura": "partiduras/301to350/330_yo_oigo_decir_que_mas_alla.pdf"
+    },
+    "331": {
+      "numero": 331,
+      "titulo": "Aunque ruja la tormenta",
+      "audio": null,
+      "partitura": "partiduras/301to350/331_aunque_ruja_la_tormenta.pdf"
+    },
+    "332": {
+      "numero": 332,
+      "titulo": "Cuán gloriosa será la mañana",
+      "audio": null,
+      "partitura": "partiduras/301to350/332_cuan_gloriosa_sera_la_manana.pdf"
+    },
+    "333": {
+      "numero": 333,
+      "titulo": "Cuán felices fuimos",
+      "audio": null,
+      "partitura": "partiduras/301to350/333_cuan_felices_fuimos.pdf"
+    },
+    "334": {
+      "numero": 334,
+      "titulo": "Dame la fe de mi Jesús",
+      "audio": null,
+      "partitura": "partiduras/301to350/334_dame_la_fe_de_mi_jesus.pdf"
+    },
+    "335": {
+      "numero": 335,
+      "titulo": "Desde el día que acepté",
+      "audio": null,
+      "partitura": "partiduras/301to350/335_desde_el_dia_que_acepte.pdf"
+    },
+    "336": {
+      "numero": 336,
+      "titulo": "En tus afanes y en tu dolor",
+      "audio": null,
+      "partitura": "partiduras/301to350/336_en_tus_afanes_y_en_tu_dolor.pdf"
+    },
+    "337": {
+      "numero": 337,
+      "titulo": "El mundo perdido en pecado se vio",
+      "audio": null,
+      "partitura": "partiduras/301to350/337_el_mundo_perdido_en_pecado_se_vio.pdf"
+    },
+    "338": {
+      "numero": 338,
+      "titulo": "Las Sagradas Escrituras",
+      "audio": null,
+      "partitura": "partiduras/301to350/338_las_sagradas_escrituras.pdf"
+    },
+    "339": {
+      "numero": 339,
+      "titulo": "El que habita al abrigo de Dios",
+      "audio": null,
+      "partitura": "partiduras/301to350/339_el_que_habita_al_abrigo_de_dios.pdf"
+    },
+    "340": {
+      "numero": 340,
+      "titulo": "Hay un lirio que habita en los valles",
+      "audio": null,
+      "partitura": "partiduras/301to350/340_hay_un_lirio_que_habita_en_los_valles.pdf"
+    },
+    "341": {
+      "numero": 341,
+      "titulo": "El gran día ya vendrá",
+      "audio": null,
+      "partitura": "partiduras/301to350/341_el_gran_dia_ya_vendra.pdf"
+    },
+    "342": {
+      "numero": 342,
+      "titulo": "Esta noche, el Padre espera",
+      "audio": null,
+      "partitura": "partiduras/301to350/342_esta_noche_el_padre_espera.pdf"
+    },
+    "343": {
+      "numero": 343,
+      "titulo": "Hay jardín memorable y hermoso",
+      "audio": null,
+      "partitura": "partiduras/301to350/343_hay_jardin_memorable_y_hermoso.pdf"
+    },
+    "344": {
+      "numero": 344,
+      "titulo": "Jesús Nazareno",
+      "audio": null,
+      "partitura": "partiduras/301to350/344_jesus_nazareno.pdf"
+    },
+    "345": {
+      "numero": 345,
+      "titulo": "Jesucristo necesita voluntarios",
+      "audio": null,
+      "partitura": "partiduras/301to350/345_jesucristo_necesita_voluntarios.pdf"
+    },
+    "346": {
+      "numero": 346,
+      "titulo": "Adelante, Cristo os llama",
+      "audio": null,
+      "partitura": "partiduras/301to350/346_adelante_cristo_os_llama.pdf"
+    },
+    "347": {
+      "numero": 347,
+      "titulo": "Soy la triste oveja",
+      "audio": null,
+      "partitura": "partiduras/301to350/347_soy_la_triste_oveja.pdf"
+    },
+    "348": {
+      "numero": 348,
+      "titulo": "Si cruzas este valle tenebroso",
+      "audio": null,
+      "partitura": "partiduras/301to350/348_si_cruzas_este_valle_tenebroso.pdf"
+    },
+    "349": {
+      "numero": 349,
+      "titulo": "Llegaremos al hogar",
+      "audio": null,
+      "partitura": "partiduras/301to350/349_llegaremos_al_hogar.pdf"
+    },
+    "350": {
+      "numero": 350,
+      "titulo": "Maravillosa gracia",
+      "audio": null,
+      "partitura": "partiduras/301to350/350_maravillosa_gracia.pdf"
+    },
+    "351": {
+      "numero": 351,
+      "titulo": "Jesús es mi Rey soberano",
+      "audio": null,
+      "partitura": "partiduras/351to400/351_jesus_es_mi_rey_soberano.pdf"
+    },
+    "352": {
+      "numero": 352,
+      "titulo": "Muchas cosas preciosas",
+      "audio": null,
+      "partitura": "partiduras/351to400/352_muchas_cosas_preciosas.pdf"
+    },
+    "353": {
+      "numero": 353,
+      "titulo": "No habrá sombras en el valle",
+      "audio": null,
+      "partitura": "partiduras/351to400/353_no_habra_sombras_en_el_valle.pdf"
+    },
+    "354": {
+      "numero": 354,
+      "titulo": "Nunca, Dios mío, cesará mi labio",
+      "audio": null,
+      "partitura": "partiduras/351to400/354_nunca_dios_mio_cesara_mi_labio.pdf"
+    },
+    "355": {
+      "numero": 355,
+      "titulo": "¡Oh! yo quiero andar con Cristo",
+      "audio": null,
+      "partitura": "partiduras/351to400/355_oh_yo_quiero_andar_con_cristo.pdf"
+    },
+    "356": {
+      "numero": 356,
+      "titulo": "Oh Señor en el campo rendido",
+      "audio": null,
+      "partitura": "partiduras/351to400/356_oh_senor_en_el_campo_rendido.pdf"
+    },
+    "357": {
+      "numero": 357,
+      "titulo": "Perdón, Padre mío",
+      "audio": null,
+      "partitura": "partiduras/351to400/357_perdon_padre_mio.pdf"
+    },
+    "358": {
+      "numero": 358,
+      "titulo": "Por la mañana yo dirijo mi alabanza",
+      "audio": null,
+      "partitura": "partiduras/351to400/358_por_la_manana_yo_dirijo_mi_alabanza.pdf"
+    },
+    "359": {
+      "numero": 359,
+      "titulo": "¡Piedad, oh Santo Dios, piedad!",
+      "audio": null,
+      "partitura": "partiduras/351to400/359_piedad_oh_santo_dios_piedad.pdf"
+    },
+    "360": {
+      "numero": 360,
+      "titulo": "Pies divinos",
+      "audio": null,
+      "partitura": "partiduras/351to400/360_pies_divinos.pdf"
+    },
+    "361": {
+      "numero": 361,
+      "titulo": "Puedo oir la voz de Cristo",
+      "audio": null,
+      "partitura": "partiduras/351to400/361_puedo_oir_la_voz_de_cristo.pdf"
+    },
+    "362": {
+      "numero": 362,
+      "titulo": "Señor, aquí a tus plantas",
+      "audio": null,
+      "partitura": "partiduras/351to400/362_senor_aqui_a_tus_plantas.pdf"
+    },
+    "363": {
+      "numero": 363,
+      "titulo": "Si en aflicciones te sientes morir",
+      "audio": null,
+      "partitura": "partiduras/351to400/363_si_en_aflicciones_te_sientes_morir.pdf"
+    },
+    "364": {
+      "numero": 364,
+      "titulo": "Tenebroso es el valle",
+      "audio": null,
+      "partitura": "partiduras/351to400/364_tenebroso_es_el_valle.pdf"
+    },
+    "365": {
+      "numero": 365,
+      "titulo": "Tierra bendita y divina",
+      "audio": null,
+      "partitura": "partiduras/351to400/365_tierra_bendita_y_divina.pdf"
+    },
+    "366": {
+      "numero": 366,
+      "titulo": "De la cumbre del Calvario",
+      "audio": null,
+      "partitura": "partiduras/351to400/366_de_la_cumbre_del_calvario.pdf"
+    },
+    "367": {
+      "numero": 367,
+      "titulo": "El Espíritu Santo",
+      "audio": null,
+      "partitura": "partiduras/351to400/367_el_espiritu_santo.pdf"
+    },
+    "368": {
+      "numero": 368,
+      "titulo": "América será para Cristo",
+      "audio": null,
+      "partitura": "partiduras/351to400/368_america_sera_para_cristo.pdf"
+    },
+    "369": {
+      "numero": 369,
+      "titulo": "Himno de Israel (Mientras que aún)",
+      "audio": null,
+      "partitura": "partiduras/351to400/369_himno_de_israel_mientras_que_aun.pdf"
+    },
+    "370": {
+      "numero": 370,
+      "titulo": "Himno de La Iglesia Evangélica Pentecostal",
+      "audio": null,
+      "partitura": "partiduras/351to400/370_himno_de_la_iglesia_evangelica_pentecostal.pdf"
+    },
+    "371": {
+      "numero": 371,
+      "titulo": "Qué bueno es recordarle",
+      "audio": null,
+      "partitura": "partiduras/351to400/371_que_bueno_es_recordarle.pdf"
+    },
+    "372": {
+      "numero": 372,
+      "titulo": "Señor tu viña es grande",
+      "audio": null,
+      "partitura": "partiduras/351to400/372_senor_tu_vina_es_grande.pdf"
+    },
+    "373": {
+      "numero": 373,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_373.pdf"
+    },
+    "374": {
+      "numero": 374,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_374.pdf"
+    },
+    "375": {
+      "numero": 375,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_375.pdf"
+    },
+    "377": {
+      "numero": 377,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_377.pdf"
+    },
+    "378": {
+      "numero": 378,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_378.pdf"
+    },
+    "379": {
+      "numero": 379,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_379.pdf"
+    },
+    "380": {
+      "numero": 380,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_380.pdf"
+    },
+    "381": {
+      "numero": 381,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_381.pdf"
+    },
+    "382": {
+      "numero": 382,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_382.pdf"
+    },
+    "383": {
+      "numero": 383,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_383.pdf"
+    },
+    "384": {
+      "numero": 384,
+      "titulo": null,
+      "audio": null,
+      "partitura": "partiduras/351to400/himno_384.pdf"
+    }
+  }
+}
